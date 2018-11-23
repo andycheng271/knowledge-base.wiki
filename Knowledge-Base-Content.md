@@ -1,5 +1,6 @@
 ## IMONE & KERYX
-* IMONE API
+[* IMONE API](https://github.com/andycheng271/knowledge-base/wiki/IMONE-API)
+
 * IMONE Backoffice
 * KERYX API
 * KERYX Backoffice
