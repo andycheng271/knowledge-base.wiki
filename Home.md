@@ -22,7 +22,7 @@
 * [Winning Gaming (Inteplay)](https://github.com/andycheng271/knowledge-base/wiki/Winning-Gaming-(Inteplay))
 
 ## IMLive
-* [Asia Gaming (AG)`](https://github.com/andycheng271/knowledge-base/wiki/Asia-Gaming-(AG))
+* [Asia Gaming (AG)](https://github.com/andycheng271/knowledge-base/wiki/Asia-Gaming-(AG))
 * [Sunbet](https://github.com/andycheng271/knowledge-base/wiki/Sunbet)
 * [EBet](https://github.com/andycheng271/knowledge-base/wiki/EBet)
 
