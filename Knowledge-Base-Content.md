@@ -1,8 +1,6 @@
-**# IMONE**
+## IMONE
 * IMONE API
 * IMONE Backoffice
-
-## dfsdfdf
 
 **# Sportsbook & Esport**
 * Sportsbook
