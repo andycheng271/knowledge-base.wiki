@@ -1,8 +1,10 @@
-**# Product**
+**# Sportsbook & Esport**
 * Sportsbook
 * Esportbull
 * Playtech
 * Skywind
+
+**# IMSlot**
 * Pragmatic Play
 * Top Trend Game
 * Spade Gaming
@@ -12,15 +14,23 @@
 * Real Time Gaming
 * Red Tiger
 * Winning Gaming (Inteplay)
+
+**# IMLive**
 * Asia Gaming (AG)
 * Sunbet
 * EBet
+
+**# IMFishing**
 * Megawin Gaming
 * Global Gaming (GG)
+
+**# IMLottery**
 * IG Lottery
 * VR Lottery
-* SG Win Gaming (Lottery)
-* SG Win Gaming (Board Gaming)
+* SG Win Gaming
+
+**# IMBoard Game**
+* SG Win Gaming
 * Kai Yuan Gaming
 * Le You Gaming
 * VF Gaming
