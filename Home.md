@@ -1,7 +1,7 @@
 ## IMONE & KERYX
 * [IMONE API](https://github.com/andycheng271/knowledge-base/wiki/1.-IMONE-API)
 * [IMONE Backoffice](https://github.com/andycheng271/knowledge-base/wiki/2.-IMONE-Backoffice)
-* KERYX API
+* [KERYX API](https://github.com/andycheng271/knowledge-base/wiki/3.-KERYX-API)
 * KERYX Backoffice
 
 ## Sportsbook & Esport
