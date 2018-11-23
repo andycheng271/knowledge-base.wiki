@@ -6,7 +6,7 @@
 
 ## Sportsbook & Esport
 * [Sportsbook](https://github.com/andycheng271/knowledge-base/wiki/5.-Sportsbook)
-* Esportbull
+* [Esportbull](https://github.com/andycheng271/knowledge-base/wiki/6.-Esportbull)
 * Playtech
 * Skywind
 
