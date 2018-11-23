@@ -1,12 +1,12 @@
 ## IMONE & KERYX
-* [IMONE API](https://github.com/andycheng271/knowledge-base/wiki/1.-IMONE-API)
-* [IMONE Backoffice](https://github.com/andycheng271/knowledge-base/wiki/2.-IMONE-Backoffice)
-* [KERYX API](https://github.com/andycheng271/knowledge-base/wiki/3.-KERYX-API)
-* [KERYX Backoffice](https://github.com/andycheng271/knowledge-base/wiki/4.-KERYX-Backoffice)
+* [IMONE API](https://github.com/andycheng271/knowledge-base/wiki/IMONE-API)
+* [IMONE Backoffice](https://github.com/andycheng271/knowledge-base/wiki/IMONE-Backoffice)
+* [KERYX API](https://github.com/andycheng271/knowledge-base/wiki/KERYX-API)
+* [KERYX Backoffice](https://github.com/andycheng271/knowledge-base/wiki/KERYX-Backoffice)
 
 ## Sportsbook / Esportbull & Direct Product
-* [Sportsbook](https://github.com/andycheng271/knowledge-base/wiki/5.-Sportsbook)
-* [Esportbull](https://github.com/andycheng271/knowledge-base/wiki/6.-Esportbull)
+* [Sportsbook](https://github.com/andycheng271/knowledge-base/wiki/Sportsbook)
+* [Esportbull](https://github.com/andycheng271/knowledge-base/wiki/Esportbull)
 * [Playtech](https://github.com/andycheng271/knowledge-base/wiki/Playtech)
 * [Skywind](https://github.com/andycheng271/knowledge-base/wiki/Skywind)
 
