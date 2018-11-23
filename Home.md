@@ -5,7 +5,7 @@
 * [KERYX Backoffice](https://github.com/andycheng271/knowledge-base/wiki/4.-KERYX-Backoffice)
 
 ## Sportsbook & Esport
-* Sportsbook
+* [Sportsbook](https://github.com/andycheng271/knowledge-base/wiki/5.-Sportsbook)
 * Esportbull
 * Playtech
 * Skywind
