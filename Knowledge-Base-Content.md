@@ -2,13 +2,13 @@
 * IMONE API
 * IMONE Backoffice
 
-**# Sportsbook & Esport**
+## Sportsbook & Esport
 * Sportsbook
 * Esportbull
 * Playtech
 * Skywind
 
-**# IMSlot**
+## IMSlot
 * Pragmatic Play
 * Top Trend Game
 * Spade Gaming
@@ -19,21 +19,21 @@
 * Red Tiger
 * Winning Gaming (Inteplay)
 
-**# IMLive**
+## IMLive
 * Asia Gaming (AG)
 * Sunbet
 * EBet
 
-**# IMFishing**
+## IMFishing
 * Megawin Gaming
 * Global Gaming (GG)
 
-**# IMLottery**
+## IMLottery
 * IG Lottery
 * VR Lottery
 * SG Win Gaming
 
-**# IMBoard Game**
+## IMBoard Game
 * SG Win Gaming
 * Kai Yuan Gaming
 * Le You Gaming
