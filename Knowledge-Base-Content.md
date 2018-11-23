@@ -1,8 +1,8 @@
-## IMONE & Keryx
+## IMONE & KERYX
 * IMONE API
 * IMONE Backoffice
-* Keryx API
-* Keryx Backoffice
+* KERYX API
+* KERYX Backoffice
 
 ## Sportsbook & Esport
 * Sportsbook
